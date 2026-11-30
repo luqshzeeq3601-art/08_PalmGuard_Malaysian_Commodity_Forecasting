@@ -1,0 +1,14 @@
+{
+  "source": "dosm",
+  "dataset": "ppi_sitc",
+  "request_url": "https://api.data.gov.my/data-catalogue/?id=ppi_sitc",
+  "resolved_url": "https://api.data.gov.my/data-catalogue/?id=ppi_sitc&filter=abs%40series%2C4%40section&date_start=2026-05-04%40date&sort=date&limit=500",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-30T12:48:15+00:00",
+  "sha256": "5edd3cbda1dc6d6b2c5ab9e8ba201b4cb6c90d28ad6453c5c4da51d7e9d53895",
+  "bytes": 19111,
+  "schema_version": "1.0",
+  "row_count": 202,
+  "snapshot_id": "dosm.ppi_sitc.2026-11-30.5edd3cbda1dc",
+  "filename": "ppi_sitc.json"
+}

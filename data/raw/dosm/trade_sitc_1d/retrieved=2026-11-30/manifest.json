@@ -1,0 +1,14 @@
+{
+  "source": "dosm",
+  "dataset": "trade_sitc_1d",
+  "request_url": "https://api.data.gov.my/data-catalogue/?id=trade_sitc_1d",
+  "resolved_url": "https://api.data.gov.my/data-catalogue/?id=trade_sitc_1d&filter=4%40section&date_start=2026-05-04%40date&sort=date&limit=500",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-30T12:48:31+00:00",
+  "sha256": "bca575c5db1fbe714bf50628e786cf116ed72a6fac39e1d141aca463a3076d09",
+  "bytes": 35746,
+  "schema_version": "1.0",
+  "row_count": 322,
+  "snapshot_id": "dosm.trade_sitc_1d.2026-11-30.bca575c5db1f",
+  "filename": "trade_sitc_1d.json"
+}
