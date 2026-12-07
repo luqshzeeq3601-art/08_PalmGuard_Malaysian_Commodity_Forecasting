@@ -1,0 +1,14 @@
+{
+  "source": "worldbank",
+  "dataset": "pink_sheet",
+  "request_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "resolved_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-07T12:31:12+00:00",
+  "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "bytes": 588632,
+  "schema_version": "1.0",
+  "row_count": 2409,
+  "snapshot_id": "worldbank.pink_sheet.2026-12-07.d7a0549513be",
+  "filename": "CMO-Historical-Data-Monthly.xlsx"
+}
