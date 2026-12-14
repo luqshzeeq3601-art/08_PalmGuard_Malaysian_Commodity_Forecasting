@@ -1,0 +1,14 @@
+{
+  "source": "bnm",
+  "dataset": "exchangerates_daily_1700",
+  "request_url": "https://api.data.gov.my/data-catalogue/?id=exchangerates_daily_1700",
+  "resolved_url": "https://api.data.gov.my/data-catalogue/?id=exchangerates_daily_1700&filter=middle%40rate_type&date_start=2026-08-09%40date&sort=date&limit=500",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-14T18:19:42+00:00",
+  "sha256": "263ebda3cf1d9e609900197ec016536e11f959b67d18c07ee1a875db015f167a",
+  "bytes": 505578,
+  "schema_version": "1.0",
+  "row_count": 5676,
+  "snapshot_id": "bnm.exchangerates_daily_1700.2026-12-14.263ebda3cf1d",
+  "filename": "exchangerates_daily_1700.json"
+}
